@@ -1,0 +1,3 @@
+Example company policy (fictional demo data).
+Customers may request a refund within 30 days of purchase. Refunds require a receipt. Digital subscriptions can be cancelled at any time, but partial months are not refunded.
+Support is available Monday through Friday from 9 AM to 5 PM. Standard support requests receive a response within two business days.
